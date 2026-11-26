@@ -1,0 +1,11 @@
+# El repositorio es PUBLICO (GitHub Pages): se ignora todo salvo la web de la bio.
+# Asi no se suben estrategia, metricas, guiones ni rutas locales.
+/*
+!/.gitignore
+!/docs/
+!/data/
+/data/*
+!/data/links-bio.json
+!/scripts/
+/scripts/*
+!/scripts/build_biolink.py

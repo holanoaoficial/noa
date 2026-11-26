@@ -1,0 +1,197 @@
+{
+  "_nota": "Fuente de la web Link in Bio. Se genera docs/index.html con: python scripts/build_biolink.py. Fechas segun data/calendario.md (manda sobre produccion/). Precios, refs y URLs copiados de data/armario-activo.md; nunca inventarlos.",
+  "actualizado": "2026-11-26",
+  "ultimos_looks": [
+    {
+      "id": "T8",
+      "titulo": "Noa en la valla",
+      "fecha": "2026-12-01",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Burdeos",
+      "prendas": [
+        {"codigo": "H5", "nombre": "Vestido blazer cruzado, burdeos", "marca": "H&M", "precio": "39,99 €", "referencia": "1362828003", "url": "https://www2.hm.com/es_es/productpage.1362828003.html"}
+      ]
+    },
+    {
+      "id": "T6",
+      "titulo": "Material girl, cena de empresa",
+      "fecha": "2026-11-30",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Cena de empresa",
+      "prendas": [
+        {"codigo": "H9", "nombre": "Vestido un hombro con lazo, rojo vivo", "marca": "H&M", "precio": "29,99 €", "referencia": "1372553003", "url": "https://www2.hm.com/es_es/productpage.1372553003.html"}
+      ]
+    },
+    {
+      "id": "V13",
+      "titulo": "Bajé a por el coche",
+      "fecha": "2026-11-29",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Fit check",
+      "prendas": [
+        {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+        {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"}
+      ]
+    },
+    {
+      "id": "T7",
+      "titulo": "8 segundos en el portal",
+      "fecha": "2026-11-28",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Fit check",
+      "prendas": [
+        {"codigo": "S4", "nombre": "Cazadora cuello chal efecto pelo, kaki", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5651/001/550", "url": "https://www.stradivarius.com/es/cazadora-cuello-chal-efecto-pelo-l05651001"},
+        {"codigo": "S7", "nombre": "Jersey cuello asimétrico, gris marengo", "marca": "Stradivarius", "precio": "22,99 €", "referencia": "5007/111/250", "url": "https://www.stradivarius.com/es/jersey-cuello-asimetrico-l05007111"}
+      ]
+    },
+    {
+      "id": "EV2",
+      "titulo": "Lo único que compraría",
+      "fecha": "2026-11-27",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Black Friday",
+      "prendas": [
+        {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
+        {"codigo": "S4", "nombre": "Cazadora cuello chal efecto pelo, kaki", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5651/001/550", "url": "https://www.stradivarius.com/es/cazadora-cuello-chal-efecto-pelo-l05651001"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"}
+      ]
+    },
+    {
+      "id": "V12",
+      "titulo": "Día de shooting",
+      "fecha": "2026-11-26",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Shooting",
+      "prendas": [
+        {"codigo": "Z12", "nombre": "Blazer jacquard peplum, negro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/348/800", "url": "https://www.zara.com/es/es/blazer-jacquard-peplum-p06318348.html"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
+        {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+        {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
+        {"codigo": "CAP2", "nombre": "Gafas MU 01XV havana miel (VAU1O1)", "marca": "Miu Miu", "precio": null, "referencia": null, "url": null}
+      ]
+    },
+    {
+      "id": "TE1",
+      "titulo": "Cena de empresa: ¿cuál?",
+      "fecha": "2026-11-25",
+      "hora": "14:00",
+      "estado": "publicado",
+      "etiqueta": "Cena de empresa",
+      "prendas": [
+        {"codigo": "Z1", "nombre": "Blazer bordada terciopelo, burdeos", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/037/681", "url": "https://www.zara.com/es/es/blazer-bordada-terciopelo-p03046037.html"},
+        {"codigo": "Z10", "nombre": "Top punto flecos hilo metalizado, dorado", "marca": "Zara", "precio": "29,95 €", "referencia": "4192/138/303", "url": "https://www.zara.com/es/es/top-punto-flecos-hilo-metalizado-p04192138.html"},
+        {"codigo": "Z13", "nombre": "Blusa fajín jacquard floral, negro", "marca": "Zara", "precio": "35,95 €", "referencia": "8973/589/800", "url": "https://www.zara.com/es/es/blusa-fajiin-jacquard-floral-p08973589.html"}
+      ]
+    },
+    {
+      "id": "AR1",
+      "titulo": "4 prendas = 6 looks",
+      "fecha": "2026-11-24",
+      "hora": "14:00",
+      "estado": "publicado",
+      "etiqueta": "Armario real",
+      "prendas": [
+        {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"},
+        {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+        {"codigo": "Z7", "nombre": "Falda midi cuadros, negro", "marca": "Zara", "precio": "25,95 €", "referencia": "4661/533/800", "url": "https://www.zara.com/es/es/falda-midi-cuadros-p04661533.html"},
+        {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"}
+      ]
+    },
+    {
+      "id": "V11",
+      "titulo": "Del 5º al bajo",
+      "fecha": "2026-11-23",
+      "hora": "14:00",
+      "estado": "publicado",
+      "etiqueta": "Un look por planta",
+      "prendas": [
+        {"codigo": "Z1", "nombre": "Blazer bordada terciopelo, burdeos", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/037/681", "url": "https://www.zara.com/es/es/blazer-bordada-terciopelo-p03046037.html"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
+        {"codigo": "S1", "nombre": "Vestido corto punto cuello barca, marrón", "marca": "Stradivarius", "precio": "19,99 €", "referencia": "8505/805", "url": "https://www.stradivarius.com/es/vestido-corto-punto-cuello-barca-l08505805"},
+        {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+        {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"}
+      ]
+    },
+    {
+      "id": "T4",
+      "titulo": "El ascensor",
+      "fecha": "2026-11-22",
+      "hora": "14:00",
+      "estado": "publicado",
+      "etiqueta": "Pausa en cada look",
+      "prendas": [
+        {"codigo": "Z12", "nombre": "Blazer jacquard peplum, negro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/348/800", "url": "https://www.zara.com/es/es/blazer-jacquard-peplum-p06318348.html"},
+        {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
+        {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
+        {"codigo": "Z7", "nombre": "Falda midi cuadros, negro", "marca": "Zara", "precio": "25,95 €", "referencia": "4661/533/800", "url": "https://www.zara.com/es/es/falda-midi-cuadros-p04661533.html"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"}
+      ]
+    },
+    {
+      "id": "EV1",
+      "titulo": "Madrid ya está así",
+      "fecha": "2026-11-21",
+      "hora": "20:45",
+      "estado": "publicado",
+      "etiqueta": "Luces de Navidad",
+      "prendas": [
+        {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+        {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"}
+      ]
+    },
+    {
+      "id": "V09",
+      "titulo": "Valencia vs Madrid",
+      "fecha": "2026-11-20",
+      "hora": "14:00",
+      "estado": "publicado",
+      "etiqueta": "Valencia vs Madrid",
+      "nota": "La blazer y el pantalón de cuadros de Zara se agotaron online (16 nov). Esta es la alternativa más parecida con stock.",
+      "prendas": [
+        {"codigo": "S2", "nombre": "Cazadora paño cuadros, beige", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5777/100/450", "url": "https://www.stradivarius.com/es/cazadora-pano-l05777100"}
+      ]
+    }
+  ],
+  "looks_sin_prendas_registradas": [],
+  "armario": [
+    {"codigo": "Z1", "nombre": "Blazer bordada terciopelo, burdeos", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/037/681", "url": "https://www.zara.com/es/es/blazer-bordada-terciopelo-p03046037.html"},
+    {"codigo": "Z4", "nombre": "Vestido punto cuello barco y cinturón, gris", "marca": "Zara", "precio": "39,95 €", "referencia": null, "url": null},
+    {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
+    {"codigo": "Z6", "nombre": "Cazadora reversible efecto pelo, marrón", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/373/700", "url": "https://www.zara.com/es/es/cazadora-reversible-efecto-pelo-p03046373.html"},
+    {"codigo": "Z7", "nombre": "Falda midi cuadros, negro", "marca": "Zara", "precio": "25,95 €", "referencia": "4661/533/800", "url": "https://www.zara.com/es/es/falda-midi-cuadros-p04661533.html"},
+    {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"},
+    {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
+    {"codigo": "Z10", "nombre": "Top punto flecos hilo metalizado, dorado", "marca": "Zara", "precio": "29,95 €", "referencia": "4192/138/303", "url": "https://www.zara.com/es/es/top-punto-flecos-hilo-metalizado-p04192138.html"},
+    {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
+    {"codigo": "Z12", "nombre": "Blazer jacquard peplum, negro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/348/800", "url": "https://www.zara.com/es/es/blazer-jacquard-peplum-p06318348.html"},
+    {"codigo": "Z13", "nombre": "Blusa fajín jacquard floral, negro", "marca": "Zara", "precio": "35,95 €", "referencia": "8973/589/800", "url": "https://www.zara.com/es/es/blusa-fajiin-jacquard-floral-p08973589.html"},
+    {"codigo": "M1", "nombre": "Jersey cuello alto botones joya, crudo", "marca": "Mango", "precio": "25,99 €", "referencia": "27011312", "url": "https://shop.mango.com/es/es/p/mujer/jerseis-y-cardigans/cuello-alto/jersey-cuello-alto-botones-joya_27011312"},
+    {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
+    {"codigo": "H2", "nombre": "Pantalón barrel con cinturón, marrón oscuro", "marca": "H&M", "precio": "29,99 €", "referencia": "1355228003", "url": "https://www2.hm.com/es_es/productpage.1355228003.html"},
+    {"codigo": "H3", "nombre": "Bolso cruzado de ante, marrón oscuro", "marca": "H&M", "precio": "79,99 €", "referencia": "1359258001", "url": "https://www2.hm.com/es_es/productpage.1359258001.html"},
+    {"codigo": "H4", "nombre": "Blazer oversize con cinturón, gris jaspeado", "marca": "H&M", "precio": "39,99 €", "referencia": "1321377003", "url": "https://www2.hm.com/es_es/productpage.1321377003.html"},
+    {"codigo": "H5", "nombre": "Vestido blazer cruzado, burdeos", "marca": "H&M", "precio": "39,99 €", "referencia": "1362828003", "url": "https://www2.hm.com/es_es/productpage.1362828003.html"},
+    {"codigo": "H6", "nombre": "Top de un hombro en velour, negro", "marca": "H&M", "precio": "14,99 €", "referencia": "1365093001", "url": "https://www2.hm.com/es_es/productpage.1365093001.html"},
+    {"codigo": "H7", "nombre": "Pantalón bootcut de velour, negro", "marca": "H&M", "precio": "22,99 €", "referencia": "1372602001", "url": "https://www2.hm.com/es_es/productpage.1372602001.html"},
+    {"codigo": "H8", "nombre": "Chaqueta globo cuello efecto pelo, verde caqui", "marca": "H&M", "precio": "59,99 €", "referencia": "1354650003", "url": "https://www2.hm.com/es_es/productpage.1354650003.html"},
+    {"codigo": "H9", "nombre": "Vestido un hombro con lazo, rojo vivo", "marca": "H&M", "precio": "29,99 €", "referencia": "1372553003", "url": "https://www2.hm.com/es_es/productpage.1372553003.html"},
+    {"codigo": "S1", "nombre": "Vestido corto punto cuello barca, marrón", "marca": "Stradivarius", "precio": "19,99 €", "referencia": "8505/805", "url": "https://www.stradivarius.com/es/vestido-corto-punto-cuello-barca-l08505805"},
+    {"codigo": "S2", "nombre": "Cazadora paño cuadros, beige", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5777/100/450", "url": "https://www.stradivarius.com/es/cazadora-pano-l05777100"},
+    {"codigo": "S3", "nombre": "Cazadora doble faz efecto piel, marrón", "marca": "Stradivarius", "precio": "59,99 €", "referencia": "5762/106/400", "url": "https://www.stradivarius.com/es/cazadora-cuello-alto-doble-faz-efecto-piel-l05762106"},
+    {"codigo": "S4", "nombre": "Cazadora cuello chal efecto pelo, kaki", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5651/001/550", "url": "https://www.stradivarius.com/es/cazadora-cuello-chal-efecto-pelo-l05651001"},
+    {"codigo": "S5", "nombre": "Cazadora doble faz cruzada, kaki", "marca": "Stradivarius", "precio": "69,99 €", "referencia": "5757/105/550", "url": "https://www.stradivarius.com/es/cazadora-doble-faz-cruzada-l05757105"},
+    {"codigo": "S6", "nombre": "Jersey básico punto tacto suave, crudo", "marca": "Stradivarius", "precio": "25,99 €", "referencia": "5008/434/004", "url": "https://www.stradivarius.com/es/jersey-basico-punto-tacto-suave-l05008434"},
+    {"codigo": "S7", "nombre": "Jersey cuello asimétrico, gris marengo", "marca": "Stradivarius", "precio": "22,99 €", "referencia": "5007/111/250", "url": "https://www.stradivarius.com/es/jersey-cuello-asimetrico-l05007111"},
+    {"codigo": "S8", "nombre": "Abrigo medio doble faz, negro", "marca": "Stradivarius", "precio": "79,99 €", "referencia": "5877/126/001", "url": "https://www.stradivarius.com/es/abrigo-medio-doble-faz-l05877126"},
+    {"codigo": "S9", "nombre": "Vestido punto corto espalda descubierta, negro", "marca": "Stradivarius", "precio": "25,99 €", "referencia": "6403/245/001", "url": "https://www.stradivarius.com/es/vestido-punto-corto-espalda-descubierta-l06403245"},
+    {"codigo": "B1", "nombre": "Cazadora trench cuello funnel, visón", "marca": "Bershka", "precio": "45,99 €", "referencia": "2105/741/830", "url": "https://www.bershka.com/es/cazadora-trench-cuello-funnel-soft-touch-c0p226926632.html"},
+    {"codigo": "CAP1", "nombre": "Bolso Lolita piel burdeos", "marca": "Bimba y Lola", "precio": "185 €", "referencia": "262BBAJ8W.10228", "url": "https://www.bimbaylola.com/es_es/bolso-lolita-piel-burdeos-262BBAJ8W.10228_DL1.html"},
+    {"codigo": "CAP2", "nombre": "Gafas MU 01XV havana miel (VAU1O1)", "marca": "Miu Miu", "precio": null, "referencia": null, "url": null}
+  ]
+}
