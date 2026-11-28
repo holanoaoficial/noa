@@ -1,7 +1,21 @@
 {
   "_nota": "Fuente de la web Link in Bio. Se genera docs/index.html con: python scripts/build_biolink.py. Fechas segun data/calendario.md (manda sobre produccion/). Precios, refs y URLs copiados de data/armario-activo.md; nunca inventarlos.",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-11-28",
   "ultimos_looks": [
+    {
+      "id": "EV-A",
+      "titulo": "Maleta de puente",
+      "fecha": "2026-12-02",
+      "hora": "14:00",
+      "estado": "programado",
+      "etiqueta": "Puente de diciembre",
+      "prendas": [
+        {"codigo": "B1", "nombre": "Cazadora trench cuello funnel, visón", "marca": "Bershka", "precio": "45,99 €", "referencia": "2105/741/830", "url": "https://www.bershka.com/es/cazadora-trench-cuello-funnel-soft-touch-c0p226926632.html"},
+        {"codigo": "H2", "nombre": "Pantalón barrel con cinturón, marrón oscuro", "marca": "H&M", "precio": "29,99 €", "referencia": "1355228003", "url": "https://www2.hm.com/es_es/productpage.1355228003.html"},
+        {"codigo": "S6", "nombre": "Jersey básico punto tacto suave, crudo", "marca": "Stradivarius", "precio": "25,99 €", "referencia": "5008/434/004", "url": "https://www.stradivarius.com/es/jersey-basico-punto-tacto-suave-l05008434"},
+        {"codigo": "S1", "nombre": "Vestido corto punto cuello barca, marrón", "marca": "Stradivarius", "precio": "19,99 €", "referencia": "8505/805", "url": "https://www.stradivarius.com/es/vestido-corto-punto-cuello-barca-l08505805"}
+      ]
+    },
     {
       "id": "T8",
       "titulo": "Noa en la valla",
