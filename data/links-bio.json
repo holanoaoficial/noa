@@ -67,7 +67,7 @@
       "titulo": "Lo único que compraría",
       "fecha": "2026-11-27",
       "hora": "14:00",
-      "estado": "programado",
+      "estado": "publicado",
       "etiqueta": "Black Friday",
       "prendas": [
         {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
