@@ -205,6 +205,7 @@
     {"codigo": "S8", "nombre": "Abrigo medio doble faz, negro", "marca": "Stradivarius", "precio": "79,99 €", "referencia": "5877/126/001", "url": "https://www.stradivarius.com/es/abrigo-medio-doble-faz-l05877126"},
     {"codigo": "S9", "nombre": "Vestido punto corto espalda descubierta, negro", "marca": "Stradivarius", "precio": "25,99 €", "referencia": "6403/245/001", "url": "https://www.stradivarius.com/es/vestido-punto-corto-espalda-descubierta-l06403245"},
     {"codigo": "B1", "nombre": "Cazadora trench cuello funnel, visón", "marca": "Bershka", "precio": "45,99 €", "referencia": "2105/741/830", "url": "https://www.bershka.com/es/cazadora-trench-cuello-funnel-soft-touch-c0p226926632.html"},
+    {"codigo": "TA1", "nombre": "Chaqueta Darling cuello mao alamares, verde", "marca": "The-Are", "precio": "104,95 €", "referencia": "CH176-VER", "url": "https://the-are.com/products/chaqueta-darling-verde"},
     {"codigo": "CAP1", "nombre": "Bolso Lolita piel burdeos", "marca": "Bimba y Lola", "precio": "185 €", "referencia": "262BBAJ8W.10228", "url": "https://www.bimbaylola.com/es_es/bolso-lolita-piel-burdeos-262BBAJ8W.10228_DL1.html"},
     {"codigo": "CAP2", "nombre": "Gafas MU 01XV havana miel (VAU1O1)", "marca": "Miu Miu", "precio": null, "referencia": null, "url": null}
   ]
