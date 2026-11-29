@@ -1,6 +1,6 @@
 {
   "_nota": "Fuente de la web Link in Bio. Se genera docs/index.html con: python scripts/build_biolink.py. Fechas segun data/calendario.md (manda sobre produccion/). Precios, refs y URLs copiados de data/armario-activo.md; nunca inventarlos.",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "ultimos_looks": [
     {
       "id": "EV-A",
@@ -31,7 +31,7 @@
       "id": "T6",
       "titulo": "Material girl, cena de empresa",
       "fecha": "2026-11-30",
-      "hora": "14:00",
+      "hora": "14:05",
       "estado": "programado",
       "etiqueta": "Cena de empresa",
       "prendas": [
