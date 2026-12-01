@@ -1,7 +1,18 @@
 {
   "_nota": "Fuente de la web Link in Bio. Se genera docs/index.html con: python scripts/build_biolink.py. Fechas segun data/calendario.md (manda sobre produccion/). Precios, refs y URLs copiados de data/armario-activo.md; nunca inventarlos.",
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-12-02",
   "ultimos_looks": [
+    {
+      "id": "TA-CEBO",
+      "titulo": "Chaqueta Darling",
+      "fecha": "2026-12-02",
+      "hora": "20:00",
+      "estado": "programado",
+      "etiqueta": "Una chaqueta, dos planes",
+      "prendas": [
+        {"codigo": "TA1", "nombre": "Chaqueta Darling cuello mao alamares, verde", "marca": "The-Are", "precio": "104,95 €", "referencia": "CH176-VER", "url": "https://the-are.com/products/chaqueta-darling-verde"}
+      ]
+    },
     {
       "id": "EV-A",
       "titulo": "Maleta de puente",
