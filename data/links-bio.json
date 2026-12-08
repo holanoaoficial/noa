@@ -1,6 +1,6 @@
 {
   "_nota": "Fuente de la web Link in Bio. Se genera docs/index.html con: python scripts/build_biolink.py. Fechas segun data/calendario.md (manda sobre produccion/). Precios, refs y URLs copiados de data/armario-activo.md; nunca inventarlos.",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-08",
   "ultimos_looks": [
     {
       "id": "TA-CEBO",
@@ -83,7 +83,7 @@
       "prendas": [
         {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
         {"codigo": "S4", "nombre": "Cazadora cuello chal efecto pelo, kaki", "marca": "Stradivarius", "precio": "49,99 €", "referencia": "5651/001/550", "url": "https://www.stradivarius.com/es/cazadora-cuello-chal-efecto-pelo-l05651001"},
-        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"}
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html", "agotada": true}
       ]
     },
     {
@@ -95,7 +95,7 @@
       "etiqueta": "Shooting",
       "prendas": [
         {"codigo": "Z12", "nombre": "Blazer jacquard peplum, negro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/348/800", "url": "https://www.zara.com/es/es/blazer-jacquard-peplum-p06318348.html"},
-        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html", "agotada": true},
         {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
         {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
         {"codigo": "CAP2", "nombre": "Gafas MU 01XV havana miel (VAU1O1)", "marca": "Miu Miu", "precio": null, "referencia": null, "url": null}
@@ -137,7 +137,7 @@
       "etiqueta": "Un look por planta",
       "prendas": [
         {"codigo": "Z1", "nombre": "Blazer bordada terciopelo, burdeos", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/037/681", "url": "https://www.zara.com/es/es/blazer-bordada-terciopelo-p03046037.html"},
-        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html", "agotada": true},
         {"codigo": "S1", "nombre": "Vestido corto punto cuello barca, marrón", "marca": "Stradivarius", "precio": "19,99 €", "referencia": "8505/805", "url": "https://www.stradivarius.com/es/vestido-corto-punto-cuello-barca-l08505805"},
         {"codigo": "Z11", "nombre": "Cazadora efecto pelo, marrón oscuro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/027/716", "url": "https://www.zara.com/es/es/cazadora-efecto-pelo-p06318027.html"},
         {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"}
@@ -155,7 +155,7 @@
         {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
         {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
         {"codigo": "Z7", "nombre": "Falda midi cuadros, negro", "marca": "Zara", "precio": "25,95 €", "referencia": "4661/533/800", "url": "https://www.zara.com/es/es/falda-midi-cuadros-p04661533.html"},
-        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"}
+        {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html", "agotada": true}
       ]
     },
     {
@@ -188,7 +188,6 @@
     {"codigo": "Z1", "nombre": "Blazer bordada terciopelo, burdeos", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/037/681", "url": "https://www.zara.com/es/es/blazer-bordada-terciopelo-p03046037.html"},
     {"codigo": "Z4", "nombre": "Vestido punto cuello barco y cinturón, gris", "marca": "Zara", "precio": "39,95 €", "referencia": null, "url": null},
     {"codigo": "Z5", "nombre": "Chaqueta efecto ante cinturón, toffe", "marca": "Zara", "precio": "49,95 €", "referencia": "8490/720/745", "url": "https://www.zara.com/es/es/chaqueta-efecto-ante-cinturon-p08490720.html"},
-    {"codigo": "Z6", "nombre": "Cazadora reversible efecto pelo, marrón", "marca": "Zara", "precio": "59,95 €", "referencia": "3046/373/700", "url": "https://www.zara.com/es/es/cazadora-reversible-efecto-pelo-p03046373.html"},
     {"codigo": "Z7", "nombre": "Falda midi cuadros, negro", "marca": "Zara", "precio": "25,95 €", "referencia": "4661/533/800", "url": "https://www.zara.com/es/es/falda-midi-cuadros-p04661533.html"},
     {"codigo": "Z8", "nombre": "Jersey básico punto cuello subido, granate", "marca": "Zara", "precio": "22,95 €", "referencia": "8851/182/791", "url": "https://www.zara.com/es/es/jersey-basico-punto-cuello-subido-p08851182.html"},
     {"codigo": "Z9", "nombre": "Jersey punto hilo metalizado, bronce", "marca": "Zara", "precio": "29,95 €", "referencia": "8146/105/312", "url": "https://www.zara.com/es/es/jersey-punto-hilo-metalizado-p08146105.html"},
@@ -197,7 +196,6 @@
     {"codigo": "Z12", "nombre": "Blazer jacquard peplum, negro", "marca": "Zara", "precio": "59,95 €", "referencia": "6318/348/800", "url": "https://www.zara.com/es/es/blazer-jacquard-peplum-p06318348.html"},
     {"codigo": "Z13", "nombre": "Blusa fajín jacquard floral, negro", "marca": "Zara", "precio": "35,95 €", "referencia": "8973/589/800", "url": "https://www.zara.com/es/es/blusa-fajiin-jacquard-floral-p08973589.html"},
     {"codigo": "M1", "nombre": "Jersey cuello alto botones joya, crudo", "marca": "Mango", "precio": "25,99 €", "referencia": "27011312", "url": "https://shop.mango.com/es/es/p/mujer/jerseis-y-cardigans/cuello-alto/jersey-cuello-alto-botones-joya_27011312"},
-    {"codigo": "H1", "nombre": "Vestido de satén con mangas globo, rojo", "marca": "H&M", "precio": "29,99 €", "referencia": "1361500001", "url": "https://www2.hm.com/es_es/productpage.1361500001.html"},
     {"codigo": "H2", "nombre": "Pantalón barrel con cinturón, marrón oscuro", "marca": "H&M", "precio": "29,99 €", "referencia": "1355228003", "url": "https://www2.hm.com/es_es/productpage.1355228003.html"},
     {"codigo": "H3", "nombre": "Bolso cruzado de ante, marrón oscuro", "marca": "H&M", "precio": "79,99 €", "referencia": "1359258001", "url": "https://www2.hm.com/es_es/productpage.1359258001.html"},
     {"codigo": "H4", "nombre": "Blazer oversize con cinturón, gris jaspeado", "marca": "H&M", "precio": "39,99 €", "referencia": "1321377003", "url": "https://www2.hm.com/es_es/productpage.1321377003.html"},
